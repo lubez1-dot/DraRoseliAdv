@@ -10,7 +10,7 @@ O site apresenta cinco temas, com 30 páginas de carrosséis, 15 Stories, cinco 
 
 ## Aprovação
 
-Para registrar pareceres, use o link completo fornecido pela equipe. O código de acesso não está neste repositório. Aprovações e comentários são salvos no serviço de aprovação já configurado, compartilhado com a versão original do site.
+Abra o site, navegue pelas artes e confira a legenda. Clique em **Aprovar conteúdo** ou escreva suas observações e clique em **Enviar considerações**. Não é necessário login, código de acesso ou identificação. As avaliações são salvas no serviço de aprovação e ficam disponíveis ao reabrir o link. Avaliações anteriores são preservadas.
 
 ## Arquivos
 
